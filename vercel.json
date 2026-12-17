@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/study/*.ts": {
+      "maxDuration": 60
+    }
+  }
+}
