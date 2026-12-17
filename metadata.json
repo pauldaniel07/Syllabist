@@ -1,0 +1,6 @@
+{
+  "name": "Syllabist — Smart AI Study Planner",
+  "description": "Generates personalized timetables, study plans, spaced-repetition revision schedules, and syllabus-grounded quizzes from any student syllabus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
